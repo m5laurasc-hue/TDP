@@ -1,0 +1,6 @@
+{
+  "name": "TDP — Gestión de Torneo",
+  "description": "Aplicación en tiempo real para anotar puntajes del torneo TDP, gestionar equipos con perfiles, historial de partidos, fases de grupos, tablas de posiciones y cruces eliminatorios con acceso de administrador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
